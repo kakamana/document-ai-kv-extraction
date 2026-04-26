@@ -1,0 +1,8 @@
+experiment_name: "document_ai_kv_extraction"
+tracking_uri: "./mlruns"
+artifact_location: "./mlruns/artifacts"
+tags:
+  portfolio: "asad-mads"
+  category: "06_computer_vision"
+  project_id: "32"
+  data_origin: "synthetic"
